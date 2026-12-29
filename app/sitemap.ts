@@ -1,6 +1,8 @@
 import { MetadataRoute } from "next";
 import { brand, categories } from "../data/brand";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!brand.websiteUrl) return [];
   const paths = ["/", ...Object.keys(categories).map((slug) => `/${slug}`)];
