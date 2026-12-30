@@ -50,7 +50,7 @@ export default function AboutVideo() {
       preload={shouldLoad ? "metadata" : "none"}
       aria-label="YAAS Gents Tailoring workshop"
     >
-      <source src={shouldLoad ? "/yaas/about-video.mp4" : undefined} type="video/mp4" />
+      <source src={shouldLoad ? "/yaas/yaas-new.mp4" : undefined} type="video/mp4" />
       Your browser does not support embedded video.
     </video>
   );

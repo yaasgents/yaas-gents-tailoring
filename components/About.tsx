@@ -10,7 +10,7 @@ export default function About() {
     <section id="about" className={styles.aboutSection}>
       <div className={`container ${styles.container}`}>
         <div className={styles.videoColumn}>
-          <ScrollReveal direction="right" className={styles.videoPlaceholder}>
+          <ScrollReveal direction="right" className={styles.videoFrame}>
             <AboutVideo />
           </ScrollReveal>
         </div>

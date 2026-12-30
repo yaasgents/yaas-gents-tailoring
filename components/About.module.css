@@ -20,18 +20,13 @@
   justify-content: center;
 }
 
-.videoPlaceholder {
+.videoFrame {
   position: relative;
-  display: flex;
   box-sizing: border-box;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: min(100%, 253.125px);
-  height: 450px;
-  max-width: 100%;
-  max-height: 450px;
-  aspect-ratio: 9 / 16;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  aspect-ratio: 16 / 9;
   margin: 0 auto;
   overflow: hidden;
   border: 1px solid var(--card-border);
@@ -39,15 +34,6 @@
   background: radial-gradient(ellipse at 55% 35%, rgba(206, 166, 91, 0.28), transparent 42%), linear-gradient(145deg, #413322, #1e1a16 76%);
   color: #fff;
   box-shadow: 0 16px 38px rgba(42, 30, 15, 0.18);
-}
-
-.videoPlaceholder::before,
-.videoPlaceholder::after {
-  display: none;
-  position: absolute;
-  content: "";
-  border: 1px solid rgba(227, 192, 128, 0.2);
-  border-radius: 50%;
 }
 
 .videoElement {
@@ -59,48 +45,7 @@
   height: 100%;
   max-width: 100%;
   max-height: 100%;
-  object-fit: cover;
-}
-
-.videoPlaceholder::before {
-  width: 76%;
-  aspect-ratio: 1;
-}
-
-.videoPlaceholder::after {
-  width: 57%;
-  aspect-ratio: 1;
-}
-
-.playMark,
-.videoLabel,
-.videoNote {
-  position: relative;
-  z-index: 1;
-}
-
-.playMark {
-  display: grid;
-  width: 58px;
-  height: 58px;
-  place-items: center;
-  padding-left: 4px;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 50%;
-  color: var(--gold-light);
-  font-size: 1.1rem;
-}
-
-.videoLabel {
-  margin-top: 1.2rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-}
-
-.videoNote {
-  margin-top: 0.45rem;
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 0.8rem;
+  object-fit: contain;
 }
 
 .eyebrow {
@@ -129,20 +74,9 @@
   .textContent {
     width: 100%;
   }
-  .videoPlaceholder {
-    width: min(100%, 196.875px);
-    height: 350px;
-    max-height: 350px;
-  }
 }
 
 @media (max-width: 480px) {
-  .videoPlaceholder {
-    width: min(196.875px, 56.25vw);
-    height: auto;
-    max-height: 350px;
-  }
-
   .paragraph {
     font-size: 1rem;
   }
